@@ -68,3 +68,7 @@ EOF
 ## TODO: 
 
 * Support more IDEs
+
+## License
+
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) 许可证。
